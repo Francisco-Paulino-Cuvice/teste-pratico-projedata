@@ -18,6 +18,7 @@ public class Main {
 
         // Inserir todos os funcionarios da tabela
         Funcionario funcionario = new Funcionario("Maria", LocalDate.of(2000, 10, 18), BigDecimal.valueOf(2009.44), "Operador");
+
         listaFuncionarios.add(funcionario);
         funcionario = new Funcionario("João", LocalDate.of(1990, 5, 12), BigDecimal.valueOf(2284.38), "Operador");
         listaFuncionarios.add(funcionario);
